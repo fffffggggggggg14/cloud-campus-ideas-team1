@@ -6,16 +6,25 @@
 ## Problem
 Course materials such as slides, lab sheets and announcements are often scattered across emails, messaging groups and personal drives. Students waste time searching for the latest version, and some miss updates entirely. Instructors have no single place to confirm which file is the current one.
 
+
 ## Proposed Idea
-_To be added in Issue #2._
+A single shared cloud space for each course, where:
+- The instructor uploads lectures, labs and announcements in organised folders.
+- Students open and download materials from any device with a university account.
+- Files are named and dated consistently, so the latest version is always clear.
+- Access is limited to enrolled students and the course instructor.
+- Students can request missing or corrected material through one simple form.
 
 ## Target Users
 - Students enrolled in a course.
 - Instructors and teaching assistants.
 - Department administrators who support course delivery.
 
-## Benefits
-_To be added in Issue #2._
 
+## Benefits
+- *One trusted location:* everyone sees the same, up-to-date materials.
+- *Anywhere access:* materials are available from any device with internet access.
+- *Less administrative effort:* fewer repeated emails and re-sent files.
+ 
 ## Team
 See [team-contributions.md](team-contributions.md).
