@@ -22,9 +22,9 @@ A single shared cloud space for each course, where:
 
 
 ## Benefits
-- *One trusted location:* everyone sees the same, up-to-date materials.
-- *Anywhere access:* materials are available from any device with internet access.
-- *Less administrative effort:* fewer repeated emails and re-sent files.
+- **One trusted location** everyone sees the same, up-to-date materials.
+- **Anywhere access** materials are available from any device with internet access.
+- **Less administrative effort** fewer repeated emails and re-sent files.
  
 ## Team
 See [team-contributions.md](team-contributions.md).
